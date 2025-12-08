@@ -27,7 +27,7 @@ function FirstPage() {
 
   };
   return (
-    <div className='h-[90vh] w-full pt-3 font-serif'>
+    <div className='h-[90vh] mt-20 w-full pt-3 font-serif'>
       <div className='text-center'>
         <p className='text-2xl'>Introduction</p>
         <p className='text-5xl pt-3'>About me</p>

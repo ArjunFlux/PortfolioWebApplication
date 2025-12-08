@@ -28,7 +28,7 @@ function SecondPage() {
     }
   ]
   return (
-    <div className='h-[90vh] w-full'>
+    <div className='h-[90vh] mt-15 w-full'>
       <div className='text-center pt-15 font-serif'>
         <p className='text-2xl'>What I Offer</p>
         <p className='text-5xl pt-2'>My Service</p>

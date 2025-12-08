@@ -24,7 +24,7 @@ function ThirdPage() {
     }
   ]
   return (
-    <div className='h-[90vh] w-full font-serif'>
+    <div className='h-[90vh] mt-20 w-full font-serif'>
       <div className='text-center pt-10'>
         <p className='text-2xl'>My portfolio</p>
         <p className='text-5xl mt-1'>My Latest Work</p>
