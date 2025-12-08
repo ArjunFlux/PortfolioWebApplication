@@ -61,7 +61,7 @@ function HeroSection() {
               <IoIosArrowRoundForward className="mt-1 ml-3" size={20} />
             </div>
           </Link>
-          <a href="/Parth upadhyay  web developer (1).pdf" download={'/Parth upadhyay  web developer (1).pdf'}>
+          <a href="/Parth upadhyay  web developer.pdf" download={'/Parth upadhyay  web developer.pdf'}>
             <div className="flex border-1 border-black px-7 rounded-4xl py-1 hover:translate-x-[10px] transition duration-200 cursor-pointer">
               <button className=" text-xl font-serif">my resume</button>
               <MdFileDownload className="mt-3 ml-3" size={30} />
